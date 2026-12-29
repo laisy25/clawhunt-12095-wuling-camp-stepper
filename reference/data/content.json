@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "event": {
+    "org": "雾岭自然教育",
+    "latin": "WULING FIELD SCHOOL",
+    "season": "2027 春季营",
+    "title": "山野三日 · 营员报名",
+    "lede": "按步骤完成营员报名。草稿只保存在这台设备上，确认后在本机生成回执，不会上传到服务器。",
+    "facts": [
+      "3 天 2 夜",
+      "9–16 岁",
+      "每组 2–5 人",
+      "限额 12 人"
+    ],
+    "footnote": "本页是 Visual Coding 参考实现：不连接后端，提交与回执均在本机完成。"
+  },
+  "steps": [
+    {
+      "id": "session",
+      "order": 1,
+      "title": "选择营期",
+      "short": "营期",
+      "weight": 18,
+      "hint": "先确定营期与报名方式。选择集体报名后，流程会新增「队伍成员」一步。"
+    },
+    {
+      "id": "camper",
+      "order": 2,
+      "title": "营员信息",
+      "short": "营员",
+      "weight": 20,
+      "hint": "填写参加本次营期的营员姓名与年龄，年龄须在 9–16 岁之间。"
+    },
+    {
+      "id": "guardian",
+      "order": 3,
+      "title": "监护人信息",
+      "short": "监护人",
+      "weight": 22,
+      "hint": "以下四项均为必填；手机号用于营期内的紧急联系。"
+    },
+    {
+      "id": "health",
+      "order": 4,
+      "title": "健康与装备",
+      "short": "健康装备",
+      "weight": 14,
+      "hint": "选择是否租借露营装备、饮食偏好；租借装备时需补充上衣尺码。"
+    },
+    {
+      "id": "team",
+      "order": 5,
+      "title": "队伍成员",
+      "short": "队伍",
+      "weight": 14,
+      "when": "group",
+      "hint": "队伍总人数包含当前营员。其他成员共 1–4 位，姓名不能重复，也不能与当前营员同名。"
+    },
+    {
+      "id": "confirm",
+      "order": 6,
+      "title": "确认提交",
+      "short": "确认",
+      "weight": 12,
+      "hint": "核对全部信息后勾选两项确认。提交只在本机生成回执，不会上传数据。"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "name": "第一营期",
+      "dates": "4 月 10 日 — 4 月 12 日",
+      "ages": "9–12 岁",
+      "venue": "松针坡营地",
+      "spots": 6
+    },
+    {
+      "id": "B",
+      "name": "第二营期",
+      "dates": "4 月 17 日 — 4 月 19 日",
+      "ages": "10–14 岁",
+      "venue": "溪谷营地",
+      "spots": 4
+    },
+    {
+      "id": "C",
+      "name": "第三营期",
+      "dates": "5 月 1 日 — 5 月 3 日",
+      "ages": "12–16 岁",
+      "venue": "云杉垭口",
+      "spots": 2
+    }
+  ],
+  "options": {
+    "registrationTypes": [
+      {
+        "value": "individual",
+        "label": "个人报名",
+        "hint": "只填写当前营员的信息，共五个步骤。"
+      },
+      {
+        "value": "group",
+        "label": "集体报名",
+        "hint": "同一队伍的 2–5 人一起报名，会多出队伍成员一步。"
+      }
+    ],
+    "relationships": [
+      "父亲",
+      "母亲",
+      "祖父母",
+      "其他监护人"
+    ],
+    "shirtSizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "diets": [
+      "无特殊要求",
+      "素食",
+      "清真",
+      "其他"
+    ],
+    "teamSizes": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "limits": {
+    "camperAge": [
+      9,
+      16
+    ],
+    "nameLength": [
+      2,
+      20
+    ],
+    "teamNameLength": [
+      2,
+      20
+    ],
+    "teamSize": [
+      2,
+      5
+    ],
+    "healthNoteMax": 200
+  }
+}

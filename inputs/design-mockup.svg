@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1420" viewBox="0 0 1440 1420" role="img" aria-labelledby="mockTitle mockDesc">
+  <title id="mockTitle">雾岭自然教育营员报名 — 中保真视觉参照稿</title>
+  <desc id="mockDesc">1440 像素宽的中保真参照：顶部品牌与草稿状态，主视觉标题与右侧深绿加权进度卡，下方白色报名卡包含五步步骤条、营期与报名方式选项以及操作栏。用于参考区块关系、色彩角色与字号层级，不是像素级描摹要求。</desc>
+
+  <rect width="1440" height="1420" fill="#f3efe4"/>
+  <circle cx="110" cy="10" r="330" fill="#d9a85c" opacity="0.12"/>
+  <circle cx="1380" cy="60" r="280" fill="#285640" opacity="0.08"/>
+
+  <!-- top bar -->
+  <g>
+    <circle cx="122" cy="58" r="21" fill="#2b5a43"/>
+    <circle cx="131" cy="49" r="3.4" fill="#e2a76b"/>
+    <path d="M107 68 L118 54 L124 62 L129 57 L137 68 Z" fill="#f4eedf"/>
+    <text x="156" y="56" font-family="'Songti SC','SimSun',Georgia,serif" font-size="20" fill="#17251e">雾岭自然教育</text>
+    <text x="156" y="72" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="9" letter-spacing="2" fill="#5f6b62">WULING FIELD SCHOOL</text>
+    <rect x="1150" y="40" width="190" height="36" rx="18" fill="#fffdf7" stroke="#dfd6c4"/>
+    <circle cx="1170" cy="58" r="4" fill="#7f9b88"/>
+    <text x="1184" y="62" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#5f6b62">草稿自动保存</text>
+  </g>
+
+  <!-- hero -->
+  <g>
+    <circle cx="104" cy="126" r="4" fill="#a9502a"/>
+    <text x="118" y="130" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" letter-spacing="2" fill="#a9502a">2027 春季营 · 雾岭自然教育</text>
+    <text x="100" y="218" font-family="'Songti SC','SimSun',Georgia,serif" font-size="82" letter-spacing="-3" fill="#17251e">山野三日，</text>
+    <text x="100" y="302" font-family="'Songti SC','SimSun',Georgia,serif" font-size="82" letter-spacing="-3" fill="#a9502a">一起去认识</text>
+    <text x="514" y="302" font-family="'Songti SC','SimSun',Georgia,serif" font-size="82" letter-spacing="-3" fill="#17251e">雾岭。</text>
+    <text x="102" y="356" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="17" fill="#3b4a40">按步骤完成营员报名。草稿只保存在这台设备上，确认后在本机生成回执，不会上传到服务器。</text>
+    <text x="102" y="386" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="17" fill="#3b4a40">草稿与回执都留在浏览器里；示例机构与营期均为虚构。</text>
+    <g font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#3b4a40">
+      <rect x="102" y="412" width="98" height="34" rx="17" fill="#fffdf7" stroke="#c8bda6"/>
+      <text x="122" y="434">3 天 2 夜</text>
+      <rect x="212" y="412" width="82" height="34" rx="17" fill="#fffdf7" stroke="#c8bda6"/>
+      <text x="232" y="434">9–16 岁</text>
+      <rect x="306" y="412" width="100" height="34" rx="17" fill="#fffdf7" stroke="#c8bda6"/>
+      <text x="326" y="434">每组 2–5 人</text>
+      <rect x="418" y="412" width="90" height="34" rx="17" fill="#fffdf7" stroke="#c8bda6"/>
+      <text x="438" y="434">限额 12 人</text>
+    </g>
+  </g>
+
+  <!-- progress card -->
+  <g>
+    <rect x="884" y="110" width="462" height="338" rx="28" fill="#1d3d2e"/>
+    <circle cx="1316" cy="420" r="110" fill="none" stroke="#f8f2e5" stroke-opacity="0.1"/>
+    <circle cx="1316" cy="420" r="144" fill="none" stroke="#f8f2e5" stroke-opacity="0.05"/>
+    <g transform="translate(966 228)">
+      <circle cx="0" cy="0" r="62" fill="none" stroke="#f8f2e5" stroke-opacity="0.14" stroke-width="10"/>
+      <text x="0" y="12" text-anchor="middle" font-family="'Songti SC','SimSun',Georgia,serif" font-size="52" fill="#fffdf7">0</text>
+      <text x="48" y="12" font-family="system-ui,'Segoe UI',sans-serif" font-size="16" fill="#f8f2e5">%</text>
+    </g>
+    <text x="1066" y="182" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" letter-spacing="2" fill="#f8f2e5" opacity="0.7">加权完成度</text>
+    <text x="1066" y="220" font-family="'Songti SC','SimSun',Georgia,serif" font-size="24" fill="#fffdf7">已填 0 / 12 个必填项</text>
+    <text x="1066" y="250" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#f8f2e5" opacity="0.8">0 / 5 步已完成</text>
+    <line x1="916" y1="316" x2="1314" y2="316" stroke="#f8f2e5" stroke-opacity="0.16"/>
+    <text x="916" y="350" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" letter-spacing="1.5" fill="#f8f2e5" opacity="0.65">接下来</text>
+    <text x="1314" y="350" text-anchor="end" font-family="'Songti SC','SimSun',Georgia,serif" font-size="20" fill="#fffdf7">选择营期</text>
+    <text x="916" y="386" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#f8f2e5" opacity="0.65">权重按步骤重要性分配；条件步骤与必填项会自动归一化。</text>
+    <text x="916" y="418" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#f8f2e5" opacity="0.82" text-decoration="underline">清空草稿</text>
+  </g>
+
+  <!-- wizard card -->
+  <g>
+    <rect x="100" y="490" width="1246" height="800" rx="30" fill="#fffcf5" stroke="#dcd3c0"/>
+    <circle cx="134" cy="538" r="4" fill="#a9502a"/>
+    <text x="146" y="542" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="10" letter-spacing="2" fill="#a9502a">报名表</text>
+    <text x="132" y="586" font-family="'Songti SC','SimSun',Georgia,serif" font-size="30" fill="#17251e">填写营员信息</text>
+    <rect x="1180" y="518" width="118" height="36" rx="18" fill="#f4eee1" stroke="#e4dac6"/>
+    <text x="1239" y="542" text-anchor="middle" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#3b4a40">第 1 / 5 步</text>
+
+    <!-- stepper -->
+    <line x1="210" y1="642" x2="1130" y2="642" stroke="#dfd6c4" stroke-width="2"/>
+    <g font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" text-anchor="middle">
+      <circle cx="210" cy="642" r="19" fill="#fffcf5" stroke="#285640" stroke-width="2"/>
+      <text x="210" y="647" font-size="13" fill="#285640">1</text>
+      <text x="210" y="682" font-size="12" fill="#17251e">营期</text>
+      <circle cx="438" cy="642" r="19" fill="#fffcf5" stroke="#c8bda6" stroke-width="2"/>
+      <text x="438" y="647" font-size="13" fill="#5f6b62">2</text>
+      <text x="438" y="682" font-size="12" fill="#5f6b62">营员</text>
+      <circle cx="666" cy="642" r="19" fill="#fffcf5" stroke="#c8bda6" stroke-width="2"/>
+      <text x="666" y="647" font-size="13" fill="#5f6b62">3</text>
+      <text x="666" y="682" font-size="12" fill="#5f6b62">监护人</text>
+      <circle cx="894" cy="642" r="19" fill="#fffcf5" stroke="#c8bda6" stroke-width="2"/>
+      <text x="894" y="647" font-size="13" fill="#5f6b62">4</text>
+      <text x="894" y="682" font-size="12" fill="#5f6b62">健康装备</text>
+      <circle cx="1130" cy="642" r="19" fill="#fffcf5" stroke="#c8bda6" stroke-width="2"/>
+      <text x="1130" y="647" font-size="13" fill="#5f6b62">5</text>
+      <text x="1130" y="682" font-size="12" fill="#5f6b62">确认</text>
+    </g>
+
+    <!-- step content -->
+    <text x="132" y="730" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="10" letter-spacing="2" fill="#a9502a">STEP 01 / 05</text>
+    <text x="132" y="774" font-family="'Songti SC','SimSun',Georgia,serif" font-size="34" fill="#17251e">选择营期</text>
+    <text x="132" y="804" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="14" fill="#5f6b62">先确定营期与报名方式。选择集体报名后，流程会新增「队伍成员」一步。</text>
+
+    <text x="132" y="848" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#17251e">营期 *</text>
+    <g>
+      <rect x="132" y="862" width="368" height="142" rx="16" fill="#fffefa" stroke="#c8bda6"/>
+      <text x="152" y="892" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#17251e">第一营期</text>
+      <text x="152" y="922" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#3b4a40">4 月 10 日 — 4 月 12 日</text>
+      <text x="152" y="950" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#5f6b62">松针坡营地 · 9–12 岁</text>
+      <text x="152" y="982" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#a9502a">余 6 席</text>
+      <circle cx="474" cy="886" r="10" fill="#fffefa" stroke="#c8bda6"/>
+
+      <rect x="520" y="862" width="368" height="142" rx="16" fill="#fffefa" stroke="#c8bda6"/>
+      <text x="540" y="892" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#17251e">第二营期</text>
+      <text x="540" y="922" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#3b4a40">4 月 17 日 — 4 月 19 日</text>
+      <text x="540" y="950" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#5f6b62">溪谷营地 · 10–14 岁</text>
+      <text x="540" y="982" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#a9502a">余 4 席</text>
+      <circle cx="862" cy="886" r="10" fill="#fffefa" stroke="#c8bda6"/>
+
+      <rect x="908" y="862" width="368" height="142" rx="16" fill="#fffefa" stroke="#c8bda6"/>
+      <text x="928" y="892" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#17251e">第三营期</text>
+      <text x="928" y="922" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#3b4a40">5 月 1 日 — 5 月 3 日</text>
+      <text x="928" y="950" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#5f6b62">云杉垭口 · 12–16 岁</text>
+      <text x="928" y="982" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#a9502a">余 2 席</text>
+      <circle cx="1250" cy="886" r="10" fill="#fffefa" stroke="#c8bda6"/>
+    </g>
+
+    <text x="132" y="1048" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#17251e">报名方式 *</text>
+    <g>
+      <rect x="132" y="1062" width="556" height="88" rx="16" fill="#fffefa" stroke="#c8bda6"/>
+      <text x="152" y="1094" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#17251e">个人报名</text>
+      <text x="152" y="1120" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#5f6b62">只填写当前营员的信息，共五个步骤。</text>
+      <circle cx="662" cy="1088" r="10" fill="#fffefa" stroke="#c8bda6"/>
+
+      <rect x="704" y="1062" width="572" height="88" rx="16" fill="#fffefa" stroke="#c8bda6"/>
+      <text x="724" y="1094" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#17251e">集体报名</text>
+      <text x="724" y="1120" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#5f6b62">同一队伍的 2–5 人一起报名，会多出队伍成员一步。</text>
+      <circle cx="1250" cy="1088" r="10" fill="#fffefa" stroke="#c8bda6"/>
+    </g>
+
+    <line x1="132" y1="1184" x2="1314" y2="1184" stroke="#dfd6c4"/>
+    <rect x="132" y="1206" width="112" height="50" rx="25" fill="none" stroke="#c8bda6"/>
+    <text x="188" y="1237" text-anchor="middle" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="14" fill="#17251e">上一步</text>
+    <text x="742" y="1237" text-anchor="middle" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#5f6b62">草稿自动保存在本机浏览器</text>
+    <rect x="1152" y="1206" width="162" height="50" rx="25" fill="#285640"/>
+    <text x="1220" y="1237" text-anchor="middle" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#fffdf5">下一步 →</text>
+  </g>
+
+  <text x="100" y="1374" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#5f6b62">视觉参照稿 · 中保真 · 1440 px。参考区块关系、色彩角色与字号层级，不要求像素级复刻；成品可补充细节与动效。</text>
+  <text x="1340" y="1374" text-anchor="end" font-family="system-ui,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#5f6b62">原创合成 · 可修改</text>
+</svg>

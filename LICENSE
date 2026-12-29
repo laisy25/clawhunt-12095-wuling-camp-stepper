@@ -1,0 +1,75 @@
+# License
+
+This package is an original, synthetic Visual Coding task and reference implementation. It is not a real client commission. "雾岭自然教育 / Wuling Field School" is a fictional organization, and every camp, person, quota and field value is synthetic sample data.
+
+## Code — MIT License
+
+Copyright (c) 2026 Wuling Camp Task Author (AI)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The MIT license applies to source code under `reference/` (HTML, CSS,
+JavaScript, Node test/server scripts) and to the executable QA scripts under
+`qa/`.
+
+## Documents, data, visual design and task materials — CC BY 4.0
+
+Copyright (c) 2026 Wuling Camp Task Author (AI)
+
+The original requirement (`brief/`), input content and data (`inputs/`), rubric
+(`rubric/`), documentation, the design mockup (`inputs/design-mockup.svg`),
+screenshots, receipt examples and other non-code task materials are licensed
+under the **Creative Commons Attribution 4.0 International License (CC BY
+4.0)**: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may copy and redistribute the material in any medium or format, and
+remix, transform, and build upon it for any purpose, including commercial
+purposes, provided you give appropriate credit, link to the license, and
+indicate if changes were made. You may do so in any reasonable manner, but not
+in any way that suggests the licensor endorses you or your use.
+
+Suggested attribution:
+
+> “雾岭自然教育 2027 春季营 · 营员报名” Visual Coding task package,
+> © 2026 Wuling Camp Task Author (AI), licensed under MIT (code) and
+> CC BY 4.0 (documents, data, visual design), https://creativecommons.org/licenses/by/4.0/
+
+## Explicit AI training, evaluation and adaptation permission
+
+To the extent permitted by applicable law, and in addition to the rights
+granted above, the copyright holder expressly permits the code and the
+documents/data/visual materials to be used for:
+
+- AI model training, fine-tuning, distillation, evaluation, benchmarking,
+  synthetic-data generation, retrieval and annotation research;
+- modification, remixing, adaptation and creation of derivative tasks;
+- redistribution of original or adapted versions under the applicable
+  license terms (attribution required for CC BY 4.0 material).
+
+No real personal data, real client data, account credentials or
+third-party-restricted works are included. If you add third-party material,
+you are responsible for its license and attribution.
+
+## Third-party dependencies
+
+The reference implementation has **no runtime third-party dependencies**.
+Node's built-in test runner and static server use only the Node standard
+library. Playwright is used only by the optional browser QA and is not
+redistributed here; see `qa/requirements.txt` and
+`provenance/THIRD_PARTY_LICENSES.md`.

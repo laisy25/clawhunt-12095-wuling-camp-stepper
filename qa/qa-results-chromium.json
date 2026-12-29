@@ -1,0 +1,773 @@
+{
+  "url": "http://127.0.0.1:4210/",
+  "browser": "chromium",
+  "checked_at": "2026-12-29T23:31:25.598629+00:00",
+  "duration_seconds": 39.45,
+  "total": 127,
+  "passed": 127,
+  "failed": 0,
+  "results": [
+    {
+      "id": "load.title",
+      "title": "页面加载并显示题目标题",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.steps",
+      "title": "个人报名默认显示 5 步",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.initial-percent",
+      "title": "初始加权进度为 0%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.initial-meta",
+      "title": "初始必填项为 0 / 12",
+      "ok": true,
+      "detail": "已填 0 / 12 个必填项"
+    },
+    {
+      "id": "load.aria-current",
+      "title": "初始步骤条只标记第 1 步为 aria-current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.future-disabled",
+      "title": "尚未到达的 4 个步骤按钮为 disabled",
+      "ok": true,
+      "detail": "disabled=4"
+    },
+    {
+      "id": "load.no-overflow-1440",
+      "title": "1440 宽无整页横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.progressbar-aria",
+      "title": "进度环提供 progressbar 角色与数值",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "validation.empty-next",
+      "title": "空表单点击下一步被拦截，摘要列出 2 项错误",
+      "ok": true,
+      "detail": "还有 2 项需要修正 | 请选择一个营期。 | 请选择报名方式。"
+    },
+    {
+      "id": "validation.focus-first",
+      "title": "校验失败后焦点落在第一个无效字段",
+      "ok": true,
+      "detail": "sessionId"
+    },
+    {
+      "id": "validation.stays-0",
+      "title": "校验失败不会改变进度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "progress.session-only",
+      "title": "只选营期时为 10%（1 / 12 必填项）",
+      "ok": true,
+      "detail": "已填 1 / 12 个必填项"
+    },
+    {
+      "id": "progress.individual-session",
+      "title": "选完营期与个人报名为 21%（2 / 12）",
+      "ok": true,
+      "detail": "已填 2 / 12 个必填项"
+    },
+    {
+      "id": "navigation.next",
+      "title": "有效下一步进入第 2 步",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "navigation.focus-title",
+      "title": "切换步骤后焦点移到步骤标题",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "navigation.live",
+      "title": "步骤切换通过 live region 播报",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "progress.invalid-not-counted",
+      "title": "无效姓名与年龄不计入进度，仍为 21%",
+      "ok": true,
+      "detail": "已填 2 / 12 个必填项"
+    },
+    {
+      "id": "validation.camper-summary",
+      "title": "营员步骤校验报告 2 项错误并停留",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "validation.inline-errors",
+      "title": "姓名与年龄都显示带 id 的行内错误",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "validation.aria-invalid",
+      "title": "无效字段设置 aria-invalid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "validation.error-focus",
+      "title": "校验失败聚焦第一个无效字段 camperName",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "validation.inline-clears",
+      "title": "修正姓名后该字段错误即时移除，年龄错误仍在",
+      "ok": true,
+      "detail": "还有 1 项需要修正 | 年龄须为 9–16 的整数。"
+    },
+    {
+      "id": "validation.summary-clears",
+      "title": "修正全部错误后错误摘要自动隐藏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "progress.camper-fixed",
+      "title": "营员信息完整后为 44%（4 / 12）",
+      "ok": true,
+      "detail": "已填 4 / 12 个必填项"
+    },
+    {
+      "id": "guardian.progress",
+      "title": "监护人 4 项完成后为 70%（8 / 12）",
+      "ok": true,
+      "detail": "已填 8 / 12 个必填项"
+    },
+    {
+      "id": "guardian.select-arrow",
+      "title": "自定义下拉箭头按 12×8 像素渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "validation.phone",
+      "title": "无效手机号被拦截并聚焦 guardianPhone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "health.release-shirt",
+      "title": "选择租借后出现上衣尺码字段",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "health.conditional-progress",
+      "title": "租借尺码计入后为 86%（11 / 13）",
+      "ok": true,
+      "detail": "已填 11 / 13 个必填项"
+    },
+    {
+      "id": "health.note-counter",
+      "title": "健康说明字数计数器随输入更新",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "confirm.summary",
+      "title": "确认页汇总营期、营员、监护人、装备与饮食",
+      "ok": true,
+      "detail": "营期 | 修改 | 营期 | 第一营期 · 4 月 10 日 — 4 月 12 日 | 报名方式 | 个人报名 | 营员 | 修改 | 姓名 | 林小满 | 年龄 | 11 岁 | 监护人 | 修改 | 姓名 | 林岚 | 关系 | 母亲 | 手机 | 13800138000 | 邮箱 | lin@example.com | 健康与装备 | 修改 | 装备 | 租借营地装备 | 尺码 | M | 饮食 | 素食 | 健康说明 | 花粉过敏，需携带抗过敏药。"
+    },
+    {
+      "id": "confirm.errors",
+      "title": "未勾选确认时提交被拦截并列出 2 项",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "confirm.complete",
+      "title": "两项确认完成后进度为 100%，错误摘要消失",
+      "ok": true,
+      "detail": "已填 13 / 13 个必填项"
+    },
+    {
+      "id": "success.title",
+      "title": "有效提交后显示完成页",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.code",
+      "title": "生成 WL-XXXXXX 格式回执编号",
+      "ok": true,
+      "detail": "回执编号 WL-2XFGK7"
+    },
+    {
+      "id": "success.stepper",
+      "title": "完成页 5 个步骤全部为完成态",
+      "ok": true,
+      "detail": "5/5"
+    },
+    {
+      "id": "success.current",
+      "title": "完成页没有 aria-current 步骤",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.actions-hidden",
+      "title": "完成页隐藏表单操作栏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.percent",
+      "title": "完成页进度为 100%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.focus",
+      "title": "完成页将焦点移到标题",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.storage",
+      "title": "提交后清除本机草稿",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.hash",
+      "title": "提交后 URL 标记为 #complete",
+      "ok": true,
+      "detail": "#complete"
+    },
+    {
+      "id": "success.save-status",
+      "title": "提交后状态提示草稿已清除",
+      "ok": true,
+      "detail": "已提交 · 草稿已清除"
+    },
+    {
+      "id": "receipt.filename",
+      "title": "回执文件名含 WL 回执编号",
+      "ok": true,
+      "detail": "wuling-camp-receipt-WL-2XFGK7.svg"
+    },
+    {
+      "id": "receipt.xml",
+      "title": "下载回执是合法 XML/SVG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.no-active-content",
+      "title": "回执 SVG 不含 script、image、foreignObject",
+      "ok": true,
+      "detail": "tags=[]"
+    },
+    {
+      "id": "receipt.no-external-refs",
+      "title": "回执 SVG 不含 href/src 外部引用",
+      "ok": true,
+      "detail": "refs=[]"
+    },
+    {
+      "id": "receipt.no-http",
+      "title": "回执 SVG 除命名空间外不含 http(s) URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.code",
+      "title": "回执包含本次回执编号",
+      "ok": true,
+      "detail": "WL-2XFGK7"
+    },
+    {
+      "id": "receipt.phone-masked",
+      "title": "回执中手机号已掩码，且不含完整手机号",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.private-fields",
+      "title": "回执不含邮箱与健康说明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.camper",
+      "title": "回执包含 林小满",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.session",
+      "title": "回执包含 第一营期",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.guardian",
+      "title": "回执包含 林岚",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.team",
+      "title": "回执不含 队伍：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "restart.reset",
+      "title": "开始新的报名恢复到第 1 步与 0%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "group.steps",
+      "title": "集体报名显示 6 步，初始进度 18%",
+      "ok": true,
+      "detail": "已填 2 / 14 个必填项"
+    },
+    {
+      "id": "group.team-step",
+      "title": "集体报名在健康与装备后进入队伍成员步骤",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "team.dynamic-rows",
+      "title": "队伍人数为 3 时生成 2 个其他成员输入框",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "team.duplicate-not-counted",
+      "title": "重名成员不计入完成度（81%）",
+      "ok": true,
+      "detail": "81"
+    },
+    {
+      "id": "team.duplicate-errors",
+      "title": "重名提交被拦截，两个字段都显示重复错误",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "team.duplicate-clears-both",
+      "title": "修正一个重名后两个成员错误都即时移除",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "team.progress",
+      "title": "3 人队伍补齐后为 88%（14 / 16，未确认前）",
+      "ok": true,
+      "detail": "已填 14 / 16 个必填项"
+    },
+    {
+      "id": "group.before-confirm",
+      "title": "确认页初始为 88%（14 / 16，6 步）",
+      "ok": true,
+      "detail": "已填 14 / 16 个必填项"
+    },
+    {
+      "id": "success.title",
+      "title": "有效提交后显示完成页",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.code",
+      "title": "生成 WL-XXXXXX 格式回执编号",
+      "ok": true,
+      "detail": "回执编号 WL-EXGGE3"
+    },
+    {
+      "id": "success.stepper",
+      "title": "完成页 6 个步骤全部为完成态",
+      "ok": true,
+      "detail": "6/6"
+    },
+    {
+      "id": "success.current",
+      "title": "完成页没有 aria-current 步骤",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.actions-hidden",
+      "title": "完成页隐藏表单操作栏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.percent",
+      "title": "完成页进度为 100%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.focus",
+      "title": "完成页将焦点移到标题",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.storage",
+      "title": "提交后清除本机草稿",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "success.hash",
+      "title": "提交后 URL 标记为 #complete",
+      "ok": true,
+      "detail": "#complete"
+    },
+    {
+      "id": "success.save-status",
+      "title": "提交后状态提示草稿已清除",
+      "ok": true,
+      "detail": "已提交 · 草稿已清除"
+    },
+    {
+      "id": "receipt.xml",
+      "title": "下载回执是合法 XML/SVG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.no-active-content",
+      "title": "回执 SVG 不含 script、image、foreignObject",
+      "ok": true,
+      "detail": "tags=[]"
+    },
+    {
+      "id": "receipt.no-external-refs",
+      "title": "回执 SVG 不含 href/src 外部引用",
+      "ok": true,
+      "detail": "refs=[]"
+    },
+    {
+      "id": "receipt.no-http",
+      "title": "回执 SVG 除命名空间外不含 http(s) URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.code",
+      "title": "回执包含本次回执编号",
+      "ok": true,
+      "detail": "WL-EXGGE3"
+    },
+    {
+      "id": "receipt.phone-masked",
+      "title": "回执中手机号已掩码，且不含完整手机号",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.private-fields",
+      "title": "回执不含邮箱与健康说明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.team-name",
+      "title": "回执包含 松针小队",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.team-members",
+      "title": "回执包含 陈一、周舟",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.session",
+      "title": "回执包含 第二营期",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt.email",
+      "title": "回执不含 lin@example.com",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "draft.saved-indicator",
+      "title": "输入后自动保存并显示时间",
+      "ok": true,
+      "detail": "已保存 07:31"
+    },
+    {
+      "id": "draft.storage",
+      "title": "草稿写入当前步骤、第 2 步与姓名",
+      "ok": true,
+      "detail": "{\"version\": 1, \"answers\": {\"sessionId\": \"A\", \"registrationType\": \"individual\", \"camperName\": \"林小满\", \"camperAge\": \"\", \"guardianName\": \"\", \"relationship\": \"\", \"guardianPhone\": \"\", \"guardianEmail\": \"\", \""
+    },
+    {
+      "id": "draft.restore-step",
+      "title": "刷新后恢复到第 2 步",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "draft.restore-value",
+      "title": "刷新后恢复已填姓名",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "draft.restore-status",
+      "title": "刷新后提示已恢复草稿",
+      "ok": true,
+      "detail": "已恢复草稿 · 07:31"
+    },
+    {
+      "id": "history.back",
+      "title": "浏览器后退回到第 1 步且保留数据",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "history.forward",
+      "title": "浏览器前进回到第 2 步且输入保留",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "draft.clear-armed",
+      "title": "清空草稿需要二次确认",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "draft.clear-done",
+      "title": "二次确认后清空草稿并回到第 1 步",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "branch.at-team",
+      "title": "集体报名可到达队伍成员步骤",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "branch.removes-team",
+      "title": "改回个人报名后队伍步骤移除，剩 5 步",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "branch.reachability",
+      "title": "切换到个人报名后确认步骤重新变为不可达",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "branch.forward-validates",
+      "title": "点击已到达的健康步骤会校验并跳转",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "a11y.skip-link-tab",
+      "title": "跳过链接可接收键盘焦点（Chromium/Firefox 为 Tab 首焦点；WebKit 用 focus 验证）",
+      "ok": true,
+      "detail": "skip-link"
+    },
+    {
+      "id": "a11y.skip-link-visible",
+      "title": "跳过链接获得焦点时可见",
+      "ok": true,
+      "detail": "matrix(1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "id": "a11y.skip-focus-main",
+      "title": "跳过链接把焦点移到 main 且不破坏步骤 URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "keyboard.enter-next",
+      "title": "键盘 Enter 激活下一步",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "keyboard.stepper-arrow",
+      "title": "步骤条方向键可移动焦点",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "keyboard.stepper-arrow-real",
+      "title": "真实 ArrowRight 在步骤条中移动焦点",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "keyboard.stepper-enter",
+      "title": "步骤按钮可用 Enter 返回上一步",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "keyboard.validation-focus",
+      "title": "键盘提交无效步骤后聚焦第一个错误字段",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "aria.required",
+      "title": "必填字段保留 HTML required 与关联 label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "aria.describedby",
+      "title": "年龄输入关联提示文本",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "aria.stepper-labels",
+      "title": "步骤按钮带步骤状态的可读名称",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "motion.no-count-up",
+      "title": "减少动态时进度数值立即到 21%",
+      "ok": true,
+      "detail": "21"
+    },
+    {
+      "id": "motion.minimal",
+      "title": "减少动态时步骤进场动画缩短到 0.01ms 级",
+      "ok": true,
+      "detail": "1e-05s"
+    },
+    {
+      "id": "motion.no-pulse",
+      "title": "减少动态时当前步骤脉冲动画关闭",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "id": "responsive.1440.no-overflow",
+      "title": "1440 宽无整页横向溢出",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "id": "responsive.1440.inside",
+      "title": "1440 宽没有可见元素越出视口",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "responsive.1440.stepper",
+      "title": "1440 宽步骤条方向为 横向",
+      "ok": true,
+      "detail": "column"
+    },
+    {
+      "id": "responsive.1024.no-overflow",
+      "title": "1024 宽无整页横向溢出",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "id": "responsive.1024.inside",
+      "title": "1024 宽没有可见元素越出视口",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "responsive.1024.stepper",
+      "title": "1024 宽步骤条方向为 横向",
+      "ok": true,
+      "detail": "column"
+    },
+    {
+      "id": "responsive.768.no-overflow",
+      "title": "768 宽无整页横向溢出",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "id": "responsive.768.inside",
+      "title": "768 宽没有可见元素越出视口",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "responsive.768.stepper",
+      "title": "768 宽步骤条方向为 横向",
+      "ok": true,
+      "detail": "column"
+    },
+    {
+      "id": "responsive.390.no-overflow",
+      "title": "390 宽无整页横向溢出",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "id": "responsive.390.inside",
+      "title": "390 宽没有可见元素越出视口",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "responsive.390.stepper",
+      "title": "390 宽步骤条方向为 纵向",
+      "ok": true,
+      "detail": "row"
+    },
+    {
+      "id": "global.console-clean",
+      "title": "全部测试页面无 console error 与 pageerror",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "global.no-external-requests",
+      "title": "全部测试页面无外部网络请求",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "global.no-bad-responses",
+      "title": "全部测试页面没有 4xx/5xx 响应",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

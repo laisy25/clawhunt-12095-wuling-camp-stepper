@@ -1,0 +1,12 @@
+# local-only
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# generated receipt downloads (samples live in qa/artifacts)
+*.tmp

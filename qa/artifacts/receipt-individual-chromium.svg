@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="802" viewBox="0 0 760 802" role="img" aria-labelledby="receiptTitle receiptDesc">
+  <title id="receiptTitle">山野三日 · 营员报名 报名回执</title>
+  <desc id="receiptDesc">2027 春季营报名回执，回执编号 WL-2XFGK7。此文件由浏览器在本机生成。</desc>
+  <rect width="760" height="802" fill="#fffdf7"/>
+  <rect width="760" height="212" fill="#1d3d2e"/>
+  <g fill="none" stroke="#e7dcc4" stroke-opacity="0.10" stroke-width="1.5">
+    <path d="M420 212 C 520 120, 600 160, 700 80 C 740 46, 760 30, 790 10"/>
+    <path d="M470 212 C 560 150, 640 190, 740 118 C 770 94, 790 76, 820 58"/>
+    <path d="M520 212 C 600 176, 680 214, 780 146 C 800 130, 820 114, 850 100"/>
+    <path d="M560 212 C 640 200, 700 236, 800 182"/>
+  </g>
+  <g font-family="'Iowan Old Style','Palatino Linotype',Georgia,'Songti SC','STSong',serif" fill="#fffdf7">
+    <text x="56" y="60" font-size="16" fill="#f0e8d7" letter-spacing="2">雾岭自然教育 · WULING FIELD SCHOOL</text>
+    <text x="56" y="116" font-size="36">营期报名回执</text>
+    <text x="56" y="150" font-size="15" fill="#cfe0d3">2027 春季营 · 山野三日 · 营员报名</text>
+  </g>
+  <g font-family="system-ui,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="56" y="244" width="270" height="40" rx="20" fill="#f1e9d6"/>
+    <text x="76" y="269" font-size="12" letter-spacing="1.4" fill="#66746a">回执编号</text>
+    <text x="152" y="269" font-size="14" font-weight="600" fill="#2b5a43" font-family="'Cascadia Mono',Consolas,monospace">WL-2XFGK7</text>
+    <g transform="translate(622 120)">
+      <circle cx="0" cy="0" r="50" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="9"/>
+      <circle cx="0" cy="0" r="50" fill="none" stroke="#e2a76b" stroke-width="9" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="0" transform="rotate(-90)"/>
+      <text x="0" y="7" text-anchor="middle" font-size="24" fill="#fffdf7" font-family="'Iowan Old Style','Palatino Linotype',Georgia,serif">100%</text>
+      <text x="0" y="28" text-anchor="middle" font-size="11" fill="#cfe0d3">已完成</text>
+    </g>
+    <text x="56" y="318" font-size="12" letter-spacing="1.6" fill="#7a857b">营员</text><text x="168" y="318" font-size="18" fill="#1c2b23">林小满 · 11 岁</text><line x1="56" y1="364" x2="704" y2="364" stroke="#e4dccb" stroke-width="1"/><text x="56" y="382" font-size="12" letter-spacing="1.6" fill="#7a857b">营期</text><text x="168" y="382" font-size="18" fill="#1c2b23">第一营期 · 4 月 10 日 — 4 月 12 日</text><text x="168" y="408" font-size="15" fill="#526157">松针坡营地 · 9–12 岁</text><line x1="56" y1="446" x2="704" y2="446" stroke="#e4dccb" stroke-width="1"/><text x="56" y="464" font-size="12" letter-spacing="1.6" fill="#7a857b">报名方式</text><text x="168" y="464" font-size="18" fill="#1c2b23">个人报名</text><line x1="56" y1="510" x2="704" y2="510" stroke="#e4dccb" stroke-width="1"/><text x="56" y="528" font-size="12" letter-spacing="1.6" fill="#7a857b">监护人</text><text x="168" y="528" font-size="18" fill="#1c2b23">林岚（母亲）</text><text x="168" y="554" font-size="15" fill="#526157">138****8000</text><line x1="56" y1="592" x2="704" y2="592" stroke="#e4dccb" stroke-width="1"/><text x="56" y="610" font-size="12" letter-spacing="1.6" fill="#7a857b">提交时间</text><text x="168" y="610" font-size="18" fill="#1c2b23">2026-12-30 07:30</text><line x1="56" y1="656" x2="704" y2="656" stroke="#e4dccb" stroke-width="1"/>
+  </g>
+  <rect x="0" y="706" width="760" height="96" fill="#f1ebdd"/>
+  <g font-family="system-ui,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6a766c">
+    <text x="56" y="744">本回执由浏览器在本机生成，未上传服务器；手机号已做掩码处理。</text>
+    <text x="56" y="766">雾岭自然教育为虚构示例机构，营期与人物均为合成数据。</text>
+  </g>
+</svg>

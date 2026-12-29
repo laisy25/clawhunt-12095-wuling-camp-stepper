@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="雾岭自然教育 2027 春季营营员报名：可交互的进度环与步骤条参考实现。">
+  <meta name="theme-color" content="#1d3d2e">
+  <title>山野三日 · 营员报名 — 雾岭自然教育</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Ccircle cx='22' cy='22' r='21' fill='%232b5a43'/%3E%3Ccircle cx='29' cy='14' r='3.2' fill='%23e2a76b'/%3E%3Cpath d='M7 31 L18 17 L24 25 L29 20 L37 31 Z' fill='%23f4eedf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到报名表</a>
+
+  <header class="topbar">
+    <a class="brand" href="#main" aria-label="雾岭自然教育，回到页面顶部">
+      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+        <circle cx="22" cy="22" r="21" fill="#2b5a43"/>
+        <circle cx="29" cy="14" r="3.2" fill="#e2a76b"/>
+        <path d="M7 31 L18 17 L24 25 L29 20 L37 31 Z" fill="#f4eedf"/>
+        <path d="M18 17 L21.2 21.4 L19 23 L16.1 19.4 Z" fill="#cfe0d3"/>
+      </svg>
+      <span class="brand-copy">
+        <span class="brand-name">雾岭自然教育</span>
+        <span class="brand-sub">WULING FIELD SCHOOL</span>
+      </span>
+    </a>
+    <div class="topbar-actions">
+      <span class="save-chip" id="saveStatus" role="status" aria-live="polite">
+        <span class="save-dot" aria-hidden="true"></span>
+        <span id="saveText">草稿自动保存</span>
+      </span>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span id="seasonLabel">2027 春季营</span> · <span id="orgLabel">雾岭自然教育</span></p>
+        <h1 id="heroTitle">山野三日，<br><em>一起去认识</em>雾岭。</h1>
+        <p class="lede" id="heroLede">用五个步骤完成营员报名。草稿只保存在这台设备上，确认后在本机生成回执，不会上传到服务器。</p>
+        <ul class="facts" id="heroFacts" aria-label="营期要点"></ul>
+      </div>
+
+      <aside class="progress-card" aria-labelledby="progressHeading">
+        <div class="progress-main">
+          <div class="ring" id="ring" role="progressbar" aria-labelledby="progressHeading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="加权完成度 0%">
+            <svg viewBox="0 0 132 132" aria-hidden="true">
+              <defs>
+                <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f1c98e"/>
+                  <stop offset="1" stop-color="#e08a5f"/>
+                </linearGradient>
+              </defs>
+              <circle class="ring-track" cx="66" cy="66" r="54"/>
+              <circle class="ring-value" id="ringValue" cx="66" cy="66" r="54" transform="rotate(-90 66 66)"/>
+            </svg>
+            <div class="ring-center" aria-hidden="true"><span id="ringPercent">0</span><small>%</small></div>
+          </div>
+          <div class="progress-copy">
+            <p class="progress-kicker" id="progressHeading">加权完成度</p>
+            <p class="progress-meta" id="progressMeta">已填 0 / 12 个必填项</p>
+            <p class="progress-steps"><strong id="doneSteps">0</strong> / <span id="stepTotal">5</span> 步已完成</p>
+          </div>
+        </div>
+        <p class="progress-next"><span>接下来</span><strong id="nextStepName">选择营期</strong></p>
+        <p class="progress-note">权重按步骤重要性分配。租借装备、集体报名等条件会改变步骤与必填项数量，进度随当前规则重新归一化。</p>
+        <button class="clear-draft" id="clearDraftBtn" type="button">清空草稿</button>
+      </aside>
+    </section>
+
+    <section class="wizard-card" id="wizard" aria-label="营员报名表">
+      <div class="wizard-head">
+        <div>
+          <p class="eyebrow eyebrow-sm"><span class="eyebrow-dot" aria-hidden="true"></span>报名表</p>
+          <h2 class="wizard-title">填写营员信息</h2>
+        </div>
+        <p class="step-counter" id="stepCounter">第 1 / 5 步</p>
+      </div>
+
+      <nav class="stepper-nav" aria-label="报名步骤">
+        <ol class="stepper" id="stepper"></ol>
+      </nav>
+
+      <form id="wizardForm" novalidate>
+        <div class="error-summary" id="errorSummary" role="alert" hidden></div>
+        <div id="stepMount"></div>
+        <div class="actions" id="actions">
+          <button class="btn btn-ghost" id="backBtn" type="button">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11.5 4.5 6 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            上一步
+          </button>
+          <p class="actions-hint">草稿自动保存在本机浏览器</p>
+          <button class="btn btn-primary" id="nextBtn" type="submit">
+            <span id="nextLabel">下一步</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 4.5 14 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <footer class="page-foot">
+      <p>雾岭自然教育是示例机构；营期、名额与人物均为合成数据，不包含真实个人信息。</p>
+      <p>本页面为原创题目参考实现，不连接后端，也没有任何第三方运行时依赖。</p>
+    </footer>
+  </main>
+
+  <div class="sr-only" id="liveStatus" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

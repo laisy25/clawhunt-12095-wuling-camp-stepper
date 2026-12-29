@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "note": "进度 = round(100 × Σ(步骤权重 × 该步骤有效必填项 / 该步骤必填项) / Σ启用步骤权重)。未列出的字段视为空。percent 为四舍五入后的整数。",
+  "weightTotal": {
+    "individual": 86,
+    "group": 100
+  },
+  "scenarios": [
+    {
+      "id": "individual-empty",
+      "label": "个人报名，初始空表单",
+      "answers": {},
+      "activeSteps": 5,
+      "validFields": 0,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 0
+    },
+    {
+      "id": "individual-session-only",
+      "label": "只选择营期 A",
+      "answers": {
+        "sessionId": "A"
+      },
+      "activeSteps": 5,
+      "validFields": 1,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 10
+    },
+    {
+      "id": "individual-session-registration",
+      "label": "营期 A + 个人报名",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual"
+      },
+      "activeSteps": 5,
+      "validFields": 2,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 21
+    },
+    {
+      "id": "individual-camper-name-only",
+      "label": "营期 A + 个人报名 + 营员姓名",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual",
+        "camperName": "林小满"
+      },
+      "activeSteps": 5,
+      "validFields": 3,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 33
+    },
+    {
+      "id": "individual-through-guardian",
+      "label": "营期、营员、监护人完整",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com"
+      },
+      "activeSteps": 5,
+      "validFields": 8,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 70
+    },
+    {
+      "id": "individual-health-rental-no",
+      "label": "不租借装备，饮食已选择，尚未确认",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求"
+      },
+      "activeSteps": 5,
+      "validFields": 10,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 86
+    },
+    {
+      "id": "individual-health-rental-yes",
+      "label": "租借装备并选择尺码与饮食，尚未确认",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "yes",
+        "shirtSize": "M",
+        "diet": "素食"
+      },
+      "activeSteps": 5,
+      "validFields": 11,
+      "totalFields": 13,
+      "weightTotal": 86,
+      "percent": 86
+    },
+    {
+      "id": "individual-one-confirm",
+      "label": "全部必填项完成，只勾选一项确认",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求",
+        "confirmInfo": true
+      },
+      "activeSteps": 5,
+      "validFields": 11,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 93
+    },
+    {
+      "id": "individual-complete",
+      "label": "个人报名全部完成",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求",
+        "confirmInfo": true,
+        "confirmRisk": true
+      },
+      "activeSteps": 5,
+      "validFields": 12,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 100
+    },
+    {
+      "id": "individual-invalid-phone",
+      "label": "手机号为无效的 123，其余通过",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "123",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求"
+      },
+      "activeSteps": 5,
+      "validFields": 9,
+      "totalFields": 12,
+      "weightTotal": 86,
+      "percent": 80
+    },
+    {
+      "id": "individual-rental-yes-no-size",
+      "label": "租借装备但未选上衣尺码",
+      "answers": {
+        "sessionId": "A",
+        "registrationType": "individual",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "yes",
+        "diet": "素食"
+      },
+      "activeSteps": 5,
+      "validFields": 10,
+      "totalFields": 13,
+      "weightTotal": 86,
+      "percent": 81
+    },
+    {
+      "id": "group-session-registration",
+      "label": "营期 B + 集体报名，队伍步骤启用",
+      "answers": {
+        "sessionId": "B",
+        "registrationType": "group"
+      },
+      "activeSteps": 6,
+      "validFields": 2,
+      "totalFields": 14,
+      "weightTotal": 100,
+      "percent": 18
+    },
+    {
+      "id": "group-through-team",
+      "label": "集体报名 3 人，队伍 4 项补齐，尚未确认",
+      "answers": {
+        "sessionId": "B",
+        "registrationType": "group",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求",
+        "teamName": "松针小队",
+        "teamSize": "3",
+        "teamMembers": [
+          "陈一",
+          "周舟"
+        ]
+      },
+      "activeSteps": 6,
+      "validFields": 14,
+      "totalFields": 16,
+      "weightTotal": 100,
+      "percent": 88
+    },
+    {
+      "id": "group-team-duplicates",
+      "label": "队伍 3 人，两个其他成员重名",
+      "answers": {
+        "sessionId": "B",
+        "registrationType": "group",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求",
+        "teamName": "松针小队",
+        "teamSize": "3",
+        "teamMembers": [
+          "陈一",
+          "陈一"
+        ]
+      },
+      "activeSteps": 6,
+      "validFields": 12,
+      "totalFields": 16,
+      "weightTotal": 100,
+      "percent": 81
+    },
+    {
+      "id": "group-team-one-missing",
+      "label": "队伍 3 人，缺少第二位其他成员",
+      "answers": {
+        "sessionId": "B",
+        "registrationType": "group",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求",
+        "teamName": "松针小队",
+        "teamSize": "3",
+        "teamMembers": [
+          "陈一",
+          ""
+        ]
+      },
+      "activeSteps": 6,
+      "validFields": 13,
+      "totalFields": 16,
+      "weightTotal": 100,
+      "percent": 85
+    },
+    {
+      "id": "group-team-one-missing-plus-one-confirm",
+      "label": "队伍仍缺一位成员，只勾选一项确认",
+      "answers": {
+        "sessionId": "B",
+        "registrationType": "group",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求",
+        "teamName": "松针小队",
+        "teamSize": "3",
+        "teamMembers": [
+          "陈一",
+          ""
+        ],
+        "confirmInfo": true
+      },
+      "activeSteps": 6,
+      "validFields": 14,
+      "totalFields": 16,
+      "weightTotal": 100,
+      "percent": 91
+    },
+    {
+      "id": "group-complete",
+      "label": "集体报名全部完成",
+      "answers": {
+        "sessionId": "B",
+        "registrationType": "group",
+        "camperName": "林小满",
+        "camperAge": "11",
+        "guardianName": "林岚",
+        "relationship": "母亲",
+        "guardianPhone": "13800138000",
+        "guardianEmail": "lin@example.com",
+        "rental": "no",
+        "diet": "无特殊要求",
+        "teamName": "松针小队",
+        "teamSize": "3",
+        "teamMembers": [
+          "陈一",
+          "周舟"
+        ],
+        "confirmInfo": true,
+        "confirmRisk": true
+      },
+      "activeSteps": 6,
+      "validFields": 16,
+      "totalFields": 16,
+      "weightTotal": 100,
+      "percent": 100
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "wuling-camp-registration",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference implementation for the Wuling camp progress & stepper Visual Coding task (no runtime dependencies).",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/model.test.mjs tests/receipt.test.mjs",
+    "check": "node --test tests/model.test.mjs tests/receipt.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
