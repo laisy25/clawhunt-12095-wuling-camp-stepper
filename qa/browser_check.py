@@ -1145,7 +1145,7 @@ def run_console_integrity(session: Session):
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--url", default="http://127.0.0.1:4210/")
+    parser.add_argument("--url", default="http://127.0.0.1:4173/")
     parser.add_argument(
         "--browser", choices=["chromium", "firefox", "webkit"], default="chromium"
     )
